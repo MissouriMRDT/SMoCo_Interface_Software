@@ -1,6 +1,6 @@
 # 2027 SMOCO Integration System
 
-##STM32 MX Setup:
+## STM32 MX Setup:
 
 These are the configuration settings to use when setting up your can peripheral in Cube MX
 
