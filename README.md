@@ -1,6 +1,15 @@
 # 2027 SMOCO Integration System
 
-## General Use Guidelines : 
+##STM32 MX Setup:
+
+These are the configuration settings to use when setting up your can peripheral in Cube MX
+
+<img src="SMOCOFDCANConfig.png">
+<img src="SMOCOFDCANNVIC.png">
+
+<br>
+
+## General Use Guidelines: 
 
 Reference Notes from the SMOCO_CAN_Protocol subrepo inorder to configure CAN vs CANFD:
 
